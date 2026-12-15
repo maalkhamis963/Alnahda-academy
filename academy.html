@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أكاديمية معهد النهضة | Al-Nahda Academy</title>
+<meta name="description" content="أكاديمية معهد النهضة: المذكرات والاختبارات والحصص المباشرة.">
+<meta name="theme-color" content="#0E2A47">
+<link rel="icon" href="mark.png">
+<link rel="stylesheet" href="academy.css">
+</head>
+<body>
+<header><div class="w bar">
+  <a class="brand" href="#/"><img src="mark.png" alt=""><span>أكاديمية معهد النهضة<small dir="ltr">AL-NAHDA ACADEMY</small></span></a>
+  <nav id="nav" aria-label="القائمة"></nav>
+  <a class="ic" id="bell" href="#/notifications" aria-label="الإشعارات" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 16V11a6 6 0 0112 0v5l2 2H4zM10 21h4"/></svg><b id="badge"></b></a>
+  <button class="ic" id="theme" aria-label="تبديل الوضع الليلي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 14.5A8.5 8.5 0 019.5 4a8.5 8.5 0 1010.500 10.500z"/></svg></button>
+  <button class="ic" id="menu" aria-label="فتح القائمة" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></header>
+<main id="app" class="w" aria-live="polite"><p class="spin">جارٍ التحميل…</p></main>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status"></div>
+<script src="config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js"></script>
+<script src="core.js"></script>
+<script src="student.js"></script>
+<script src="teacher.js"></script>
+<script src="live.js"></script>
+<script>start()</script>
+</body>
+</html>
